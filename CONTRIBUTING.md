@@ -4,12 +4,12 @@ Please complete this before class.
 
 ## 1. Create a GitHub account
 
-If you don't already have one: https://github.com/join
+If you don't already have one: <https://github.com/join>
 
 ## 2. Install Git
 
 - **Mac**: open Terminal, run `git --version` — it will prompt an install if needed
-- **Windows**: https://git-scm.com/download/win
+- **Windows**: <https://git-scm.com/download/win>
 - **Linux**: `sudo apt install git` (or your distro's package manager)
 
 Confirm it worked:
