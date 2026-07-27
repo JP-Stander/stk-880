@@ -1,0 +1,41 @@
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Editors / IDEs ----
+.vscode/
+.idea/
+*.swp
+
+# ---- R ----
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Data (never commit large or raw data) ----
+data/raw/
+*.csv
+*.xlsx
+*.parquet
+!car/**/*.csv   # allow small example data inside the car exercise if needed
+
+# ---- Credentials — never commit these ----
+.env
+*.pem
+secrets.*
+
+# ---- Rendered output ----
+*.html
+*.pdf
+!README.pdf
