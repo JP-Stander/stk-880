@@ -32,7 +32,7 @@ So you can be added as a collaborator on this repo.
 ## 5. Clone the repo
 
 ```bash
-git clone https://github.com/[ORG-OR-USER]/[REPO-NAME].git
+git clone https://github.com/JP-Stander/stk-880.git
 cd [REPO-NAME]
 ```
 
