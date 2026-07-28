@@ -21,7 +21,7 @@ See [`car/README.md`](car/README.md) for the full step-by-step instructions.
 
 ## Repo structure
 
-```
+```plaintext
 .
 ├── car/                        # the group exercise lives here
 │   ├── README.md                # exercise instructions
