@@ -1,7 +1,7 @@
 """Simple ordinary least squares linear regression."""
 
 from __future__ import annotations
-
+import numpy as np
 from typing import Sequence
 
 
