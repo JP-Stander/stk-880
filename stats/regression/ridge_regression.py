@@ -1,5 +1,5 @@
-# Install packages if necessary:
-# pip install numpy pandas matplotlib scikit-learn
+## Install packages if necessary:
+## pip install numpy pandas matplotlib scikit-learn
 
 import numpy as np
 import pandas as pd
@@ -12,10 +12,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.linear_model import RidgeCV
 from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
 
-
-# -------------------------------------------------------
-# 1. Load the dataset
-# -------------------------------------------------------
+## 1. Load the dataset
 diabetes = load_diabetes(as_frame=True)
 
 X = diabetes.data
@@ -26,9 +23,7 @@ print("\nFirst five observations:")
 print(X.head())
 
 
-# -------------------------------------------------------
-# 2. Divide data into training and testing sets
-# -------------------------------------------------------
+## 2. Divide data into training and testing sets
 X_train, X_test, y_train, y_test = train_test_split(
     X,
     y,
@@ -37,15 +32,12 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 
 
-# -------------------------------------------------------
-# 3. Specify candidate alpha values
-# -------------------------------------------------------
+## 3. Specify candidate alpha values
 alpha_values = np.logspace(-4, 4, 100)
 
 
-# -------------------------------------------------------
-# 4. Create the Ridge regression pipeline
-# -------------------------------------------------------
+
+## 4. Create the Ridge regression pipeline
 ridge_pipeline = Pipeline([
     ("scaler", StandardScaler()),
     ("ridge", RidgeCV(
@@ -56,21 +48,16 @@ ridge_pipeline = Pipeline([
 ])
 
 
-# -------------------------------------------------------
-# 5. Fit the model
-# -------------------------------------------------------
+## 5. Fit the model
 ridge_pipeline.fit(X_train, y_train)
 
 
-# -------------------------------------------------------
-# 6. Generate predictions
-# -------------------------------------------------------
+## 6. Generate predictions
 y_pred = ridge_pipeline.predict(X_test)
 
 
-# -------------------------------------------------------
-# 7. Evaluate model performance
-# -------------------------------------------------------
+## 7. Evaluate model performance
+
 mse = mean_squared_error(y_test, y_pred)
 rmse = np.sqrt(mse)
 mae = mean_absolute_error(y_test, y_pred)
@@ -87,9 +74,7 @@ print(f"Mean absolute error: {mae:.4f}")
 print(f"R-squared: {r_squared:.4f}")
 
 
-# -------------------------------------------------------
-# 8. Display the estimated coefficients
-# -------------------------------------------------------
+## 8. Display the estimated coefficients
 ridge_coefficients = ridge_pipeline.named_steps["ridge"].coef_
 
 coefficient_table = pd.DataFrame({
@@ -110,9 +95,7 @@ print("\nRidge coefficients:")
 print(coefficient_table.drop(columns="Absolute coefficient"))
 
 
-# -------------------------------------------------------
-# 9. Plot actual values against predicted values
-# -------------------------------------------------------
+## 9. Plot actual values against predicted values
 plt.figure(figsize=(8, 6))
 
 plt.scatter(y_test, y_pred, alpha=0.7)
@@ -125,6 +108,7 @@ plt.plot(
     [minimum, maximum],
     linestyle="--"
 )
+
 
 plt.xlabel("Actual values")
 plt.ylabel("Predicted values")
