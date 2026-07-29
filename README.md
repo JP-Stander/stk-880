@@ -13,6 +13,8 @@ Git, creating a GitHub account, and confirming you have access to this repo.
 | Algorithm         | Class              | Module                                        |
 |-------------------|--------------------|-----------------------------------------------|
 | Linear regression | `LinearRegression` | `stats/regression/linear_regression.py`       |
+| Poisson Regression | `PoissonRegression` | `stats/regression/poisson_regression.py`    |
+
 
 More algorithms will be added here as the class progresses.
 
