@@ -1,11 +1,6 @@
 from sklearn.linear_model import Lasso
 
 def lasso_regression(X_train, y_train, X_test, alpha=1.0):
-    """
-    Lasso Regression
-    
-    Performs variable selection through L1 penalty
-    """
     
     model = Lasso(alpha=alpha)
     
