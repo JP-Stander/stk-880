@@ -1,7 +1,6 @@
 
 import math
 
-
 class PoissonRegression:
     """Poisson Regression fit via Newton-Raphson (IRLS).
 
@@ -217,21 +216,4 @@ class PoissonRegression:
 
         pseudo_r2 = 1.0 - (ll_model / ll_null)
         return pseudo_r2
-
-
-if __name__ == "__main__":
-    # Small hard-coded example: counts depend on a single predictor
-    X_train = [[1.0], [2.0], [3.0], [4.0], [5.0], [6.0], [7.0], [8.0]]
-    y_train = [2, 3, 6, 7, 9, 15, 18, 24]
-
-    model = PoissonRegression()
-    model.fit(X_train, y_train)
-
-    print("Fitted coefficients (intercept, slope):", model.coefficients)
-
-    X_test = [[2.5], [6.5]]
-    predictions = model.predict(X_test)
-    print("Predictions for X_test:", predictions)
-
-    pseudo_r2 = model.score(X_train, y_train)
-    print("McFadden's pseudo R^2 on training data:", pseudo_r2)
+    
