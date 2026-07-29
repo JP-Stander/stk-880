@@ -1,7 +1,6 @@
 """Simple ordinary least squares linear regression."""
 
 from __future__ import annotations
-
 from typing import Sequence
 
 
