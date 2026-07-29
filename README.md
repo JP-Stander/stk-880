@@ -1,34 +1,33 @@
-# Git & GitHub — Class Workshop Repo
+# STK 880 — Statistics Code Repo
 
-This repository is used in our Git and GitHub session. It contains the
-hands-on exercise we'll work through together: **designing a car as a
-group, using Git branches, commits, and pull requests.**
+This repository collects the statistics code we build together in STK 880,
+starting with a small linear regression implementation.
 
 ## Before class
 
 Please complete the setup steps in `CONTRIBUTING.md` beforehand — installing
 Git, creating a GitHub account, and confirming you have access to this repo.
 
-## What we'll do
+## Available algorithms
 
-1. Clone this repository
-2. Claim a car component in [`car/spec.md`](car/spec.md)
-3. Create a branch, write a spec for your component, and open a pull request
-4. Review a classmate's pull request
-5. Merge — and resolve a conflict if one comes up
+| Algorithm         | Class              | Module                                        |
+|-------------------|--------------------|-----------------------------------------------|
+| Linear regression | `LinearRegression` | `stats/regression/linear_regression.py`       |
 
-See [`car/README.md`](car/README.md) for the full step-by-step instructions.
+More algorithms will be added here as the class progresses.
+
 
 ## Repo structure
 
 ```
 .
-├── car/                        # the group exercise lives here
-│   ├── README.md                # exercise instructions
-│   ├── spec.md                  # shared checklist — claim your part here
-│   └── TEMPLATE.md              # copy this to start your component's file
+├── stats/
+│   └── regression/
+│       └── linear_regression.py     # LinearRegression class (OLS)
 ├── .github/
-│   ├── workflows/ci.yml         # lints markdown files on every PR
+│   ├── workflows/
+│   │   ├── ci.yml                   # lints markdown files on every PR
+│   │   └── black.yml                # checks Python formatting with Black
 │   ├── PULL_REQUEST_TEMPLATE.md
 │   └── ISSUE_TEMPLATE/
 ├── .gitignore
@@ -44,6 +43,8 @@ worth noticing as we go:
 
 - `.github/workflows/ci.yml` runs automatically on every pull request —
   this is GitHub Actions in practice, not just theory
+- `.github/workflows/black.yml` enforces consistent Python formatting on
+  every pull request using [Black](https://black.readthedocs.io/)
 - `.pre-commit-config.yaml` catches simple mistakes (trailing whitespace,
   broken YAML) before they're even committed
 - The PR template and issue template standardise how people describe their

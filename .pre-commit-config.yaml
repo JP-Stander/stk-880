@@ -16,6 +16,11 @@ repos:
       - id: markdownlint
         args: ["--disable", "MD013"]  # don't enforce a line-length limit
 
+  - repo: https://github.com/psf/black
+    rev: 24.4.2
+    hooks:
+      - id: black
+
 # ---------------------------------------------------------------
 # To use this:
 #   pip install pre-commit --break-system-packages

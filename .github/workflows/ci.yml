@@ -19,18 +19,3 @@ jobs:
           globs: |
             **/*.md
             !.github/**
-
-  check-spec:
-    runs-on: ubuntu-latest
-    needs: markdown-lint
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Confirm spec.md was updated
-        run: |
-          if [ ! -f car/spec.md ]; then
-            echo "car/spec.md is missing!"
-            exit 1
-          fi
-          echo "spec.md found."
