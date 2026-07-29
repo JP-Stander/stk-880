@@ -235,4 +235,3 @@ if __name__ == "__main__":
 
     pseudo_r2 = model.score(X_train, y_train)
     print("McFadden's pseudo R^2 on training data:", pseudo_r2)
-
