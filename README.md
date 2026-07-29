@@ -13,6 +13,7 @@ Git, creating a GitHub account, and confirming you have access to this repo.
 | Algorithm         | Class              | Module                                        |
 |-------------------|--------------------|-----------------------------------------------|
 | Linear regression | `LinearRegression` | `stats/regression/linear_regression.py`       |
+| Lasso regression  | `LassoRegression` | `stats/regression/lasso_regression.py`       |
 
 More algorithms will be added here as the class progresses.
 
